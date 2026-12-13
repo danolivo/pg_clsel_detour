@@ -1,0 +1,7 @@
+*.o
+*.so
+*.bc
+*.ltrans*
+results/
+regression.diffs
+regression.out
